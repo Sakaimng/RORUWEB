@@ -19,8 +19,8 @@
       s_suggested: "You asked for {d}. Does the new time work?", s_cancel_guest: "You cancelled. Your pass is back.", s_cancel_decline: "You said no to the new time. Nothing was used.",
       s_cancel_staff: "Cancelled by the shop. Your pass is back.", s_cancel_req: "Request cancelled. Nothing was used.",
       cancel_req: "Cancel request", cancel_bk: "Cancel booking", accept: "Accept new time", decline: "Decline", shop_says: "From the shop:",
-      sheet_nav: "Kama Dinner", t_sheet_nav: "Tobiko Dinner", sheet_t: "Book Kama Dinner", t_sheet_t: "Book Tobiko Dinner", sheet_s: "Regular menu · table for 1 or 2", t_sheet_s: "Regular menu · 1 pax only", pick_day: "1 · Pick a day", pick_time: "2 · Pick a time", note_l: "5 · Note (optional)", pax_l: "2 · Guests", pax_1: "1 guest", pax_2: "2 guests", pax_n: "Table for {n}", pick_day3: "3 · Pick a day", pick_time3: "4 · Pick a time", pax_note: "Same 1 pass for 1 or 2 guests.", loc_l: "1 · Pick a location", pick_day2: "2 · Pick a day", pick_time2: "3 · Pick a time", soon: "Coming soon", h_t: "Your {t} member perk",
-      note_ph: "Anything we should know? e.g. allergies", closed_note: "Kama Dinner is Monday to Thursday. Fri, Sat and Sun can't be picked.",
+      sheet_nav: "Kama Dinner", t_sheet_nav: "Tobiko Dinner", sheet_t: "Book Kama Dinner", t_sheet_t: "Book Tobiko Dinner", sheet_s: "Regular menu · table for 1 or 2", t_sheet_s: "Regular menu · 1 pax only", pick_day: "1 · Pick a day", pick_time: "2 · Pick a time", note_l: "5 · Note (optional)", pax_l: "2 · Guests", pax_1: "1 guest", pax_2: "2 guests", pax_n: "Table for {n}", pick_day3: "3 · Pick a day", pick_time3: "4 · Pick a time", pax_note: "Same 1 pass for 1 or 2 guests.", t_pax_note: "1 pax only · uses 1 Tobiko Dinner pass.", loc_l: "1 · Pick a location", pick_day2: "2 · Pick a day", pick_time2: "3 · Pick a time", soon: "Coming soon", h_t: "Your {t} member perk",
+      note_ph: "Anything we should know? e.g. allergies", closed_note: "Kama Dinner is Monday to Thursday. Fri, Sat and Sun can't be picked.", t_closed_note: "Tobiko Dinner is Monday to Thursday. Fri, Sat and Sun can't be picked.",
       pick_first: "Pick a day first", send: "Send request", sum_none: "Pick a day and a time", pass_note: "Your pass is used only when the shop confirms.",
       done_t: "Requested", done_s: "Waiting for confirmation", done_p: "We'll confirm in the app. You can cancel any time before then.", done_btn: "Done",
       ask_cancel_bk: "Cancel this booking?", ask_cancel_req: "Cancel this request?", ask_p_bk: "{d}. Your Kama pass comes back.", ask_p_req: "{d}. Nothing has been used yet.",
@@ -50,8 +50,8 @@
       s_suggested: "你原本揀咗 {d}。新時間得唔得？", s_cancel_guest: "你已取消，次數已退返。", s_cancel_decline: "你拒絕咗新時間，冇用到次數。",
       s_cancel_staff: "餐廳已取消，次數已退返。", s_cancel_req: "申請已取消，冇用到次數。",
       cancel_req: "取消申請", cancel_bk: "取消預約", accept: "接受新時間", decline: "拒絕", shop_says: "餐廳留言：",
-      sheet_nav: "Kama 晚宴", t_sheet_nav: "Tobiko 晚宴", sheet_t: "預約 Kama 晚宴", t_sheet_t: "預約 Tobiko 晚宴", sheet_s: "正常菜單 · 1 或 2 位", t_sheet_s: "正常菜單 · 僅限 1 位", pick_day: "1 · 揀日子", pick_time: "2 · 揀時間", note_l: "5 · 備註（可選）", pax_l: "2 · 人數", pax_1: "1 位", pax_2: "2 位", pax_n: "{n} 位", pick_day3: "3 · 揀日子", pick_time3: "4 · 揀時間", pax_note: "1 位或 2 位都係用 1 次。", loc_l: "1 · 揀分店", pick_day2: "2 · 揀日子", pick_time2: "3 · 揀時間", soon: "即將開業", h_t: "你的 {t} 會員禮遇",
-      note_ph: "有咩要我哋知？例如敏感食物", closed_note: "Kama 晚宴只限星期一至四，星期五、六、日揀唔到。",
+      sheet_nav: "Kama 晚宴", t_sheet_nav: "Tobiko 晚宴", sheet_t: "預約 Kama 晚宴", t_sheet_t: "預約 Tobiko 晚宴", sheet_s: "正常菜單 · 1 或 2 位", t_sheet_s: "正常菜單 · 僅限 1 位", pick_day: "1 · 揀日子", pick_time: "2 · 揀時間", note_l: "5 · 備註（可選）", pax_l: "2 · 人數", pax_1: "1 位", pax_2: "2 位", pax_n: "{n} 位", pick_day3: "3 · 揀日子", pick_time3: "4 · 揀時間", pax_note: "1 位或 2 位都係用 1 次。", t_pax_note: "僅限 1 位 · 使用 1 次 Tobiko 晚宴券。", loc_l: "1 · 揀分店", pick_day2: "2 · 揀日子", pick_time2: "3 · 揀時間", soon: "即將開業", h_t: "你的 {t} 會員禮遇",
+      note_ph: "有咩要我哋知？例如敏感食物", closed_note: "Kama 晚宴只限星期一至四，星期五、六、日揀唔到。", t_closed_note: "Tobiko 晚宴只限星期一至四，星期五、六、日揀唔到。",
       pick_first: "請先揀日子", send: "送出申請", sum_none: "請揀日子同時間", pass_note: "餐廳確認後先會用一次。",
       done_t: "已申請", done_s: "等待確認", done_p: "我哋會喺 App 內確認。確認前你隨時可以取消。", done_btn: "完成",
       ask_cancel_bk: "取消呢個預約？", ask_cancel_req: "取消呢個申請？", ask_p_bk: "{d}。Kama 次數會退返。", ask_p_req: "{d}。未用到任何次數。",
@@ -176,7 +176,7 @@
       const tabs = '<div class="kd-tg" role="tablist">' + GR.map(g => { const n = avail(g); return '<button type="button" role="tab" class="kd-tgb' + (g[0] === grp ? " on" : "") + '" data-grp="' + g[0] + '" aria-selected="' + (g[0] === grp) + '"' + (sel.date && !n ? " disabled" : "") + ">" + esc(tx("g_" + g[0])) + "</button>"; }).join("") + "</div>";
       host.innerHTML = '<div class="kd-lbl">' + esc(opts.dayLabel || tx("pick_day")) + "</div>" +
         '<div class="kd-strip" role="group">' + days.map(chip).join("") + "</div>" +
-        '<p class="kd-closed">' + ic("cal", 1.8) + esc(tx("closed_note")) + "</p>" +
+        '<p class="kd-closed">' + ic("cal", 1.8) + esc(tx((opts && opts.closedKey) || "closed_note")) + "</p>" +
         '<div class="kd-lbl">' + esc(opts.timeLabel || tx("pick_time")) + "</div>" +
         (sel.date ? tabs + '<div class="kd-times">' + shown.map(x => '<button type="button" class="kd-time' + (x.t === sel.time ? " on" : "") + '" data-time="' + x.t + '"' + (x.past ? " disabled" : "") + ' aria-pressed="' + (x.t === sel.time) + '">' + esc(tLbl(x.t)) + "</button>").join("") + "</div>"
                   : '<p class="kd-hint">' + esc(tx("pick_first")) + "</p>");
@@ -251,7 +251,7 @@
     const sel = { date: null, time: null, shop: op.id, seats: maxP };
     const locHtml = () => '<div class="kd-lbl">' + esc(tx("loc_l")) + '</div><div class="kd-locs">' + L0.map(l => '<button type="button" class="kd-loc' + (l.id === sel.shop ? " on" : "") + (l.open ? "" : " soon") + '" data-loc="' + esc(l.id) + '"' + (l.open ? "" : " disabled") + ' aria-pressed="' + (l.id === sel.shop) + '">' + ic("pin", 2) + "<b>" + esc(lk() === "zh" ? l.zh : l.en) + "</b>" + (l.open ? "" : '<span class="kd-soon">' + esc(tx("soon")) + "</span>") + "</button>").join("") + "</div>";
     // f49e: party size, a segmented 1 | 2 (default 2). Both use one pass.
-    const paxHtml = () => '<div class="kd-lbl" id="kdPaxL">' + esc(tx("pax_l")) + '</div><div class="kd-pax" role="radiogroup" aria-labelledby="kdPaxL">' + [1, 2].filter(n => n <= maxP).map(n => '<button type="button" role="radio" class="kd-px' + (n === sel.seats ? " on" : "") + '" data-pax="' + n + '" aria-checked="' + (n === sel.seats) + '">' + ic(n === 1 ? "person" : "people", 2) + "<b>" + esc(tx("pax_" + n)) + "</b></button>").join("") + '</div><p class="kd-pax-n">' + esc(tx("pax_note")) + "</p>";
+    const paxHtml = () => '<div class="kd-lbl" id="kdPaxL">' + esc(tx("pax_l")) + '</div><div class="kd-pax" role="radiogroup" aria-labelledby="kdPaxL">' + [1, 2].filter(n => n <= maxP).map(n => '<button type="button" role="radio" class="kd-px' + (n === sel.seats ? " on" : "") + '" data-pax="' + n + '" aria-checked="' + (n === sel.seats) + '">' + ic(n === 1 ? "person" : "people", 2) + "<b>" + esc(tx("pax_" + n)) + "</b></button>").join("") + '</div><p class="kd-pax-n">' + esc(tx(isT ? "t_pax_note" : "pax_note")) + "</p>";
     sh.body.innerHTML = '<div class="kd-ttl">' + esc(tx(isT ? "t_sheet_t" : "sheet_t")) + '</div><p class="kd-s">' + ic("kama", 1.9) + esc(tx(isT ? "t_sheet_s" : "sheet_s")) + '</p><div id="kdLoc">' + locHtml() + '</div><div id="kdPax">' + paxHtml() + '</div><div id="kdPick"></div>' +
       '<div class="kd-lbl">' + esc(tx("note_l")) + '</div><textarea id="kdNote" class="kd-note" maxlength="300" rows="2" placeholder="' + esc(tx("note_ph")) + '"></textarea>' +
       '<div class="kd-foot"><div class="kd-sum" id="kdSum"></div><div class="kd-err hide" id="kdErr"></div><button type="button" class="kd-btn big" id="kdSend" disabled>' + esc(tx("send")) + '</button><p class="kd-pass">' + ic("check", 1.8) + esc(tx("pass_note")) + "</p></div>";
@@ -261,7 +261,7 @@
     wireLoc();
     const wirePax = () => sh.body.querySelectorAll("[data-pax]").forEach(b => b.onclick = () => { sel.seats = +b.dataset.pax; sh.body.querySelector("#kdPax").innerHTML = paxHtml(); wirePax(); sum(); });
     wirePax();
-    picker(sh.body.querySelector("#kdPick"), rules, sel, sum, { dayLabel: tx("pick_day3"), timeLabel: tx("pick_time3") }); sum();
+    picker(sh.body.querySelector("#kdPick"), rules, sel, sum, { dayLabel: tx("pick_day3"), timeLabel: tx("pick_time3"), closedKey: isT ? "t_closed_note" : "closed_note" }); sum();
     sh.body.querySelector("#kdSend").onclick = async (e) => {
       const btn = e.currentTarget, er = sh.body.querySelector("#kdErr"); er.classList.add("hide"); busy(btn, true);
       try {
