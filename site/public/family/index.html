@@ -26,7 +26,7 @@
 <script src="/loyalty/passport.js?v=f56"></script>
 <script src="/loyalty/badges.js?v=b3"></script>
 <script src="/loyalty/scratch.js?v=f55"></script>
-<script src="/loyalty/kama.js?v=f55"></script>
+<script src="/loyalty/kama.js?v=f55b"></script>
 </head>
 <body>
 <div class="wrap" id="app" style="visibility:hidden">
@@ -715,7 +715,7 @@
       h += '<div class="perkgrp' + (open ? "" : " locked") + (ti === mine ? " mine" : "") + '"><div class="perkhead"><b>' + TN[tr] + "</b>" + (ti === mine ? '<span class="perktag you">' + t("perks_you") + "</span>" : !open ? '<span class="perktag">🔒 ' + t("perks_from", { t: TN[tr] }) + "</span>" : "") + "</div>";
       if (ti > 0) h += '<div class="perkplus">' + t("perks_plus", { t: TN[TIERS[ti - 1]] }) + "</div>";
       list.forEach(p => {
-        const x = (me.mults && me.mults[tr]) || "", name = (zh ? p.name_zh : p.name_en).replace("{x}", x).replace("{p}", kd.passes != null ? kd.passes : 2);
+        const x = (me.mults && me.mults[tr]) || "", tp = (kd.tier_passes && kd.tier_passes[tr] != null) ? kd.tier_passes[tr] : (p.per_period != null ? p.per_period : (tr === "tobiko" ? 1 : 2)), name = (zh ? p.name_zh : p.name_en).replace("{x}", x).replace("{p}", tp);
         const det = zh ? p.detail_zh : p.detail_en;
         let extra = "";
         const lx = open ? ((me.perk_status || {}).limited || []).find(x => x.key === p.key) : null; // v48: available / used this month / passes left
